@@ -1,0 +1,20 @@
+i       Insert
+Esc     Normal mode
+:w      Save
+:q      Quit
+:wq     Save and quit
+:q!     Quit without saving
+h j k l Move cursor
+w       Next word
+b       Previous word
+0       Start of line
+$       End of line
+gg      First line
+G       Last line
+dd      Delete line
+yy      Copy line
+p       Paste
+u       Undo
+Ctrl+r  Redo
+/text   Search
+:%s/a/b/g  Replace all
